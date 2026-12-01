@@ -18,7 +18,7 @@
 4. Start the app:
 
    ```sh
-   npx start
+   npm start
    ```
 
 5. Connect your phone and computer to the same Wi-Fi. Scan the QR code with your iPhone camera or with Expo Go on Android.
