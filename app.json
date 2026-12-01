@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "my-expo-app",
-    "slug": "my-expo-app",
+    "name": "shelfStacker",
+    "slug": "shelfStacker",
     "version": "1.0.0",
 
     "web": {
